@@ -1,0 +1,12 @@
+# Secrets — never commit your bot token
+.env
+
+# Database
+data/
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
